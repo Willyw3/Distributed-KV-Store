@@ -16,9 +16,9 @@ const (
 // Operation describes a mutation that can later be logged and replicated.
 // Value is ignored for deletes.
 type Operation struct {
-	Type  OperationType
-	Key   string
-	Value string
+	Type  OperationType `json:"type"`
+	Key   string        `json:"key"`
+	Value string        `json:"value,omitempty"`
 }
 
 // Store is safe for concurrent use. Its zero value is an empty store.
